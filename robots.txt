@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--cloud-hm5hh783b.com/sitemap.xml
